@@ -1,5 +1,10 @@
-## Hi there 👋
-
+## James King - Petroleum/Well Engineering ︱ Project Management
+C Eng, C Sci, C Phys, MInstP, MSc, BSc (Hons.), Dip Mgmt
+## Contact
+jamie@kingpetroleum.co.uk︱jk.diatomic@pm.me︱WhatsApp:@jk.diatomic︱+66 832538653︱LinkedIn.com/in/jkkps
+## About
+Over 40-years international experience in delivering Oil and Gas Field Development and Abandonment projects, including more specialist HPHT, Geothermal, CCS and Subsea projects, for major IOC's, NOC's and independent clients. Registered Chartered Physicist (UK Institute of Physics), Chartered Scientist (UK Science Council) and Chartered Engineer (UK Engineering Council). Holds a BSc (Hons.) degree in Physics/ Engineering, an MSc in Petroleum Engineering, and post-graduate Business Management Diploma. Former section chairman of the Society of Petroleum Engineers, with an SPE outstanding leadership award. Initially employed and trained as a Geoscientist and Petroleum Engineer at Shell UK Ltd. in the 80’s. Later (1998), moved into the Well Engineering discipline for Shell, undertaking an offshore field-based company representative North Sea position, then as a Well Design Engineer in The Hague. Employed by BP (2001) as a Wells Superintendent, and Well and Reservoir Team Leader, before moving to Perenco as Drilling Manager. Since 2001, also employed as a subsurface consultant on both onshore and offshore oil and gas projects worldwide. Extensive
+experience and knowledge on a range of oil and gas field development projects, well delivery and intervention activities. Also previously trained and registered as a UKCS Offshore Installation Manager (OIM), and previously registered as UKCS Statutory Duty Holder (>350 wells) for BP.
 <!--
 **kingpetroleum/kingpetroleum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
